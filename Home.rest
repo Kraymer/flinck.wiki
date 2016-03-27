@@ -1,5 +1,5 @@
 Buckets
-=======
+-------
 
 Here are the three possibles syntaxes to use when defining buckets directory.
 Say you want to split movies into three groups : those having imdb ratings respectively lower/equal/higher than 7.x 
